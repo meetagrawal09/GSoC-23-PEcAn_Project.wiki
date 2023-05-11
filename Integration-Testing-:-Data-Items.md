@@ -1,5 +1,5 @@
 # **Data Items** 
-### `pecan.data.atmosphere` packages:
+
 ### **`CRUNCEP`**
 
  * Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to checking file formats. 
