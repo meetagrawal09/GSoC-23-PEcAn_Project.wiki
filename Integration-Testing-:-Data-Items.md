@@ -64,5 +64,18 @@ The `download.CRUNCEP` function possesses a parameter `maxErrors` which can be t
 ### **`Fluxnet2015`**
 
 
+***
+### **`NOAA GEFS`**
+
+***
+
+### **`ERA5`**
+
+***
+
+### **`Ameriflux LBL`**
+
+***
+
 
 
