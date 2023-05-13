@@ -4,21 +4,43 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
+| `check_model_run()` | |
+| `qsub_run_finished()` | |
+| `fqdn()` | |
+| `is.localhost()` | |
+| `kill.tunnel()` | |
+| `open_tunnel()` | |
+| `qsub_get_jobid()` | |
+| `rabbitmq_parse_uri()` | |
+| `rabbitmq_send_message()` | |
+| `rabbitmq_create_queue()` | |
+| `rabbitmq_post_message()` | |
+| `rabbitmq_get_message()` | |
+| `remote.copy.from()` | |
+| `remote.copy.to()` | |
+| `remote.execute.cmd()` | |
+| `remote.execute.R()` | |
+| `setup_modellauncher()` | |
+| `start_qsub()` | |
+| `start_rabbitmq()` | |
+| `start_serial()` | |
+| `start.model.runs()` | |
+| `runModule.start.model.runs()` | |
 
 ### `PEcAn.settings`
 
 | Function Name | Status of Unit Testing |
 |---|---|
+| `addSecrets()` | |
+| `()` | |
+| `()` | |
+| `()` | |
+| `()` | |
+| `()` | |
+| `()` | |
+| `()` | |
+| `()` | |
+| `()` | |
 | `()` | |
 
 ### `PEcAn.utils`
