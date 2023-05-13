@@ -151,10 +151,10 @@
 | `convert_input()` | |
 | `.get.file.deletion.commands()` | |
 | `append.covariate()` | |
-| `query.covariates()` | |
-| `arrhenius.scaling.traits()` | |
+| `query.covariates()` | ✅ |
+| `arrhenius.scaling.traits()` | ✅ |
 | `filter_sunleaf_traits()` | |
-| `db_merge_into()` | |
+| `db_merge_into()` | ✅ |
 | `dbfile.input.insert()` | |
 | `dbfile.input.check()` | |
 | `dbfile.posterior.insert()` | |
@@ -164,20 +164,20 @@
 | `dbfile.file()` | |
 | `dbfile.id()` | |
 | `dbfile.move()` | |
-| `derive.trait()` | |
+| `derive.trait()` | ✅ |
 | `derive.traits()` | |
 | `fetch.stats2se()` | |
 | `get_postgres_envvars()` | |
-| `get.trait.data.pft()` | |
+| `get.trait.data.pft()` | ✅ |
 | `get.trait.data()` | |
 | `input.name.check()` | |
-| `insert_table()` | |
+| `insert_table()` | ✅ |
 | `match_dbcols()` | |
 | `match_colnames()` | |
 | `insert.format.vars()` | |
 | `met_inputs()` | |
 | `pft.add.spp()` | |
-| `query_pfts()` | |
+| `query_pfts()` | ✅ |
 | `query.data()` | |
 | `betyConnect()` | |
 | `fancy_scientific()` | |
@@ -196,29 +196,29 @@
 | `query.file.path()` | |
 | `query.format.vars()` | |
 | `bety2pecan()` | |
-| `query.pft_species()` | |
-| `query.pft_cultivars()` | |
+| `query.pft_species()` | ✅ |
+| `query.pft_cultivars()` | ✅ |
 | `query.priors()` | |
 | `query_priors()` | |
 | `query.site()` | |
 | `query.trait.data()` | |
-| `query.traits()` | |
+| `query.traits()` | ✅ |
 | `query.yields()` | |
 | `search_references()` | |
 | `search_reference_single()` | |
 | `stamp_started()` | |
 | `stamp_finished()` | |
-| `symmetric_setdiff()` | |
-| `take.samples()` | |
+| `symmetric_setdiff()` | ✅ |
+| `take.samples()` | ✅ |
 | `try2sqlite()` | |
-| `db.query()` | |
+| `db.query()` | ✅ |
 | `db.open()` | |
-| `db.close()` | |
+| `db.close()` | ✅ |
 | `db.print.connections()` | |
 | `db.exists()` | |
 | `db.showQueries()` | |
 | `db.getShowQueries()` | |
-| `get.id()` | | 
+| `get.id()` | ✅ | 
 | `default_hostname()` | |
 
 ### `PEcAn.logger`
