@@ -1,5 +1,3 @@
-# **Data Items** 
-
 ### **`CRUNCEP`**
 
  * Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to checking file formats. 
@@ -75,6 +73,25 @@ The `download.CRUNCEP` function possesses a parameter `maxErrors` which can be t
 
 ### **`Ameriflux LBL`**
 
+Lets breakdown the `download.AmerifluxLBL` function as a PoC(Proof of Concept) to checking file formats.
+
+* The `download.AmerifluxLBL` uses the `ameriflux` package to download data.
+`amerifluxr::amf_download_base` function is used to download AmeriFlux BASE data product.
+
+     Argument to `amerifluxr::amf_download_base` function:
+      
+     | Argument Name | Description |
+     |---|---|
+     | `user_id` | AmeriFlux account username (character) |
+     | `user_email` | AmeriFlux account user email (character) |
+     | `site_id` | A scalar or vector of character specifying the AmeriFlux Site ID (CC-Sss) |
+     | `data_product` | Defaulted to "BASE-BADM" |
+     | `data_policy` | "CCBY4.0" or "LEGACY" |
+     | `agree_policy` | TRUE/FALSE (Acknowledgement of agreement to the AmeriFlux Data use policy) |
+     | `intended_use` | Defaulted to "model" |
+     | `intended_use_text` | Defaulted to "PEcAn download" |
+     | `out_dir` | Output directory for downloaded data |
+     | `verbose` | TRUE/FALSE (Show feedback on download progress) |
 ***
 
 
