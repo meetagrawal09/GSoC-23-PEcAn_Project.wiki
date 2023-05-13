@@ -74,8 +74,8 @@
 | `cf2doy()` | |
 | `clear.scratch()` | |
 | `days_in_year()` | |
-| `distn.stats()` | |
-| `distn.table.stats()` | |
+| `distn.stats()` | ✅ |
+| `distn.table.stats()` | ✅ |
 | `download.url()` | |
 | `url_found()` | |
 | `full.path()` | |
@@ -91,42 +91,42 @@
 | `r2bugs.distributions()` | |
 | `bugs2r.distributions()` | |
 | `bugs.rdist()` | |
-| `read_web_config()` | |
-| `read.output()` | |
+| `read_web_config()` | ✅ |
+| `read.output()` | ✅ |
 | `remove.config()` | |
 | `seconds_in_year()` | |
-| `status.start()` | |
-| `status.end()` | |
-| `status.skip()` | |
-| `status.check()` | |
+| `status.start()` | ✅ |
+| `status.end()` | ✅ |
+| `status.skip()` | ✅ |
+| `status.check()` | ✅ |
 | `get_status_path()` | |
 | `timezone_hour()` | |
 | `to_ncdim()` | |
 | `to_ncvar()` | |
-| `transformstats()` | |
-| `ud_convert()` | |
-| `unit_is_parseable()` | |
+| `transformstats()` | ✅ |
+| `ud_convert()` | ✅ |
+| `unit_is_parseable()` | ✅ |
 | `units_are_equivalent()` | |
-| `mstmipvar()` | |
+| `mstmipvar()` | ✅ |
 | `left.pad.zeros()` | |
 | `zero.truncate()` | |
 | `rsync()` | |
 | `ssh()` | |
-| `vecpaste()` | |
-| `get.run.id()` | |
+| `vecpaste()` | ✅ |
+| `get.run.id()` | ✅ |
 | `zero.bounded.density()` | |
-| `summarize.result()` | |
+| `summarize.result()` | ✅ |
 | `get.stats.mcmc()` | |
 | `paste.stats()` | |
 | `get.parameter.stat()` | |
 | `pdf.stats()` | |
 | `trait.lookup()` | |
 | `tabnum()` | |
-| `arrhenius.scaling()` | |
+| `arrhenius.scaling()` | ✅ |
 | `capitalize()` | |
 | `newxtable()` | |
 | `bibtexify()` | |
-| `as.sequence()` | |
+| `as.sequence()` | ✅ |
 | `temp.settings()` | |
 | `tryl()` | |
 | `load.modelpkg()` | |
