@@ -36,7 +36,7 @@
 | `check.inputs()` | |
 | `check.database()` | |
 | `check.bety.version()` | |
-| `check.settings()` | |
+| `check.settings()` | ✅ |
 | `check.run.settings()` | |
 | `check.model.settings()` | |
 | `check.workflow.settings()` | |
@@ -48,20 +48,20 @@
 | `getRunSettings()` | |
 | `setOutDir()` | |
 | `setDates()` | |
-| `fix.deprecated.settings()` | |
+| `fix.deprecated.settings()` | ✅ |
 | `get_args()` | |
 | `listToXml.default()` | |
 | `loadPath.sitePFT()` | |
-| `MultiSettings()` | |
-| `papply()` | |
+| `MultiSettings()` | ✅ |
+| `papply()` | ✅ |
 | `site.pft.linkage()` | |
 | `prepare.settings()` | |
-| `read.settings()` | |
+| `read.settings()` | ✅ |
 | `strip_comments()` | |
-| `SafeList()` | |
-| `Settings()` | |
+| `SafeList()` | ✅ |
+| `Settings()` | ✅ |
 | `site.pft.link.settings()` | |
-| `update.settings()` | |
+| `update.settings()` | ✅ |
 | `write.settings()` | |
 
 ### `PEcAn.utils`
@@ -225,15 +225,15 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `logger.debug()` | |
-| `logger.info()` | |
-| `logger.warn()` | |
-| `logger.error()` | |
+| `logger.debug()` | ✅ |
+| `logger.info()` | ✅ |
+| `logger.warn()` | ✅ |
+| `logger.error()` | ✅ |
 | `logger.severe()` | |
 | `logger.message()` | |
 | `logger.setLevel()` | |
 | `logger.getLevelNumber()` | |
-| `logger.getLevel()` | |
+| `logger.getLevel()` | ✅ |
 | `logger.setUseConsole()` | |
 | `logger.setOutputFile()` | |
 |`logger.setQuitOnSevere()`| |
@@ -270,7 +270,7 @@
 | `find_formats_without_inputs()` | |
 | `find_inputs_without_formats()` | |
 | `get_table_column_names()` | |
-| `new.taylor()` | |
+| `new.taylor()` | ✅ |
 | `write_out_table()` | |
 
 
