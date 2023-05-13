@@ -5,9 +5,26 @@
 | Function Name | Status of Unit Testing |
 |---|---|
 | `logger.debug()` | |
-| `logger.debug()` | |
-| `logger.debug()` | |
-| `logger.debug()` | |
+| `logger.info()` | |
+| `logger.warn()` | |
+| `logger.error()` | |
+| `logger.severe()` | |
+| `logger.message()` | |
+| `logger.setLevel()` | |
+| `logger.getLevelNumber()` | |
+| `logger.getLevel()` | |
+| `logger.setUseConsole()` | |
+| `logger.setOutputFile()` | |
+|`logger.setQuitOnSevere()`| |
+|`logger.setWidth()`| |
+|`print2string()`| |
+|`severeifnot()`| |
+|`errorifnot()`| |
+|`warnifnot()`| |
+|`infoifnot()`| |
+|`debugifnot()`| |
+|`check_conditions()`| |
+|`is_definitely_true()`| |
 
 
 ### `PEcAn.qaqc`
