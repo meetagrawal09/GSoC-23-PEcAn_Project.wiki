@@ -26,6 +26,20 @@
 |`check_conditions()`| |
 |`is_definitely_true()`| |
 
+### `PEcAn.visualization`
+
+| Function Name | Status of Unit Testing |
+|---|---|
+| `add_icon()` | |
+| `ciEnvelope()` | |
+| `map.output()` | |
+| `data.fetch()` | |
+| `plot_netcdf()` | |
+| `dhist()` | |
+| `iqr()` | |
+| `plot_data()` | |
+| `theme_border()` | |
+| `vwReg()` | |
 
 ### `PEcAn.qaqc`
 
