@@ -32,16 +32,36 @@
 | Function Name | Status of Unit Testing |
 |---|---|
 | `addSecrets()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
-| `()` | |
+| `check.inputs()` | |
+| `check.database()` | |
+| `check.bety.version()` | |
+| `check.settings()` | |
+| `check.run.settings()` | |
+| `check.model.settings()` | |
+| `check.workflow.settings()` | |
+| `check.database.settings()` | |
+| `check.ensemble.settings()` | |
+| `clean.settings()` | |
+| `createSitegroupMultiSettings()` | |
+| `createMultiSiteSettings()` | |
+| `getRunSettings()` | |
+| `setOutDir()` | |
+| `setDates()` | |
+| `fix.deprecated.settings()` | |
+| `get_args()` | |
+| `listToXml.default()` | |
+| `loadPath.sitePFT()` | |
+| `MultiSettings()` | |
+| `papply()` | |
+| `site.pft.linkage()` | |
+| `prepare.settings()` | |
+| `read.settings()` | |
+| `strip_comments()` | |
+| `SafeList()` | |
+| `Settings()` | |
+| `site.pft.link.settings()` | |
+| `update.settings()` | |
+| `write.settings()` | |
 
 ### `PEcAn.utils`
 
