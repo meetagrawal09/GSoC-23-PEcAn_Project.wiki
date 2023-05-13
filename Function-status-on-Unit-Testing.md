@@ -1,5 +1,29 @@
 ## Base Packages
 
+### `PEcAn.remote`
+
+| Function Name | Status of Unit Testing |
+|---|---|
+| `()` | |
+
+### `PEcAn.settings`
+
+| Function Name | Status of Unit Testing |
+|---|---|
+| `()` | |
+
+### `PEcAn.utils`
+
+| Function Name | Status of Unit Testing |
+|---|---|
+| `()` | |
+
+### `PEcAn.DB`
+
+| Function Name | Status of Unit Testing |
+|---|---|
+| `()` | |
+
 ### `PEcAn.logger`
 
 | Function Name | Status of Unit Testing |
