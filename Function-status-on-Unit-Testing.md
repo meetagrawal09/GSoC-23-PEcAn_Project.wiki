@@ -73,6 +73,25 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
+| `assign.treatments()` | |
+| `check.lists()` | |
+| `clone_pft()` | |
+| `convert_input()` | |
+| `.get.file.deletion.commands()` | |
+| `append.covariate()` | |
+| `query.covariates()` | |
+| `arrhenius.scaling.traits()` | |
+| `filter_sunleaf_traits()` | |
+| `db_merge_into()` | |
+| `dbfile.input.insert()` | |
+| `dbfile.input.check()` | |
+| `dbfile.posterior.insert()` | |
+| `dbfile.posterior.check()` | |
+| `dbfile.insert()` | |
+| `dbfile.check()` | |
+| `dbfile.file()` | |
+| `dbfile.id()` | |
+| `dbfile.move()` | |
 | `()` | |
 
 ### `PEcAn.logger`
