@@ -4,11 +4,11 @@ Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to che
 
 * Input Parameter Values: 
   ```
-  > outfolder <-"./cruncepData"
-  > start_date <-"2000-01-01"
-  > end_date <-2000-12-31"
-  > lat.in <- 40
-  > lon.in <- -88
+  outfolder  <- "./cruncepData"
+  start_date <- "2000-01-01"
+  end_date   <- "2000-12-31"
+  lat.in     <- 40
+  lon.in     <- -88
   ```
 
 * Steps:
@@ -27,14 +27,32 @@ Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to che
 
 ### **`Fluxnet2015`**
 
+Lets breakdown the `download.Fluxnet2015` function as a PoC(Proof of Concept) to checking file formats.
+
 * Input Parameter Values:
+  ```
+  sitename   <- 'Niwot Ridge Forest/LTER NWT1'
+  lat        <-  40.0329
+  lon        <- -105.546
+  start_date <- "2000/01/01"
+  end_date   <- "2014/12/31"
+  outfolder  <- "./fluxnetData"
+  ```
 * Steps:
 * Results:
 
 ***
 ### **`NOAA GEFS`**
 
+Lets breakdown the `download.NOAA_GEFS` function as a PoC(Proof of Concept) to checking file formats.
+
 * Input Parameter Values:
+  ```
+  outfolder <- "./noaa_gefsData" 
+  lat.in    <- 45.805925 
+  lon.in    <- -90.07961 
+  site_id   <- 676
+  ```
 * Steps:
 * Results:
 
@@ -42,8 +60,19 @@ Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to che
 
 ### **`ERA5`**
 
+Lets breakdown the `download.ERA5.old` function as a PoC(Proof of Concept) to checking file formats.
+
 * Input Parameter Values:
+  ```
+  outfolder  <- "./era5Data"
+  start_date <- "2010-01-01",
+  end_date   <- "2010-02-01",
+  lat.in     <- 45.5594
+  lon.in     <- -84.6738
+  ```
+
 * Steps:
+
 * Results:
 
 ***
@@ -54,10 +83,10 @@ Lets breakdown the `download.AmerifluxLBL` function as a PoC(Proof of Concept) t
 
 * Input Parameter Values: 
   ```
-  > sitename <-"US-Akn"
-  > outfolder <- "./amerifluxData"
-  > start_date <-"2011-01-01"
-  > end_date <- "2011-12-31"
+  sitename   <- "US-Akn"
+  outfolder  <- "./amerifluxData"
+  start_date <- "2011-01-01"
+  end_date   <- "2011-12-31"
   ```
 * Steps:
   * The `download.AmerifluxLBL` uses the `ameriflux` package to download data.
