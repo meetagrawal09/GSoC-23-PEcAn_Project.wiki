@@ -223,6 +223,8 @@
 
 ### `PEcAn.logger`
 
+**PR :** [Improving test coverage for PEcAn.logger package #3171](https://github.com/PecanProject/pecan/pull/3171)
+
 | Function Name | Status of Unit Testing |
 |---|---|
 | `logger.debug()` | ✅ |
