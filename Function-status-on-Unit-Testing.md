@@ -1,32 +1,46 @@
 ## Base Packages
+   
+  **Pull Requests**
+
+  | Title | Link |
+  |---|---|
+  | Improving test coverage for `PEcAn.logger` package | [#3171](https://github.com/PecanProject/pecan/pull/3171) |
+  
+  **Legend** 
+
+  | Emoji/Icon | Definition |
+  |---|---|
+  | ☑️ | Test Existed before GSoC |
+  | ✅ | Test added during GSoC |
+
 
 ### `PEcAn.remote`
 
 | Function Name | Status of Unit Testing |
 |---|---|
 | `check_model_run()` | |
-| `qsub_run_finished()` | ✅ |
-| `fqdn()` | ✅ |
-| `is.localhost()` | ✅ |
+| `qsub_run_finished()` | ☑️ |
+| `fqdn()` | ☑️ |
+| `is.localhost()` | ☑️ |
 | `kill.tunnel()` | |
 | `open_tunnel()` | |
-| `qsub_get_jobid()` | ✅ |
+| `qsub_get_jobid()` | ☑️ |
 | `rabbitmq_parse_uri()` | |
 | `rabbitmq_send_message()` | |
 | `rabbitmq_create_queue()` | |
 | `rabbitmq_post_message()` | |
 | `rabbitmq_get_message()` | |
 | `remote.copy.from()` | |
-| `remote.copy.to()` | ✅ |
-| `remote.execute.cmd()` | ✅ |
-| `remote.execute.R()` | ✅ |
+| `remote.copy.to()` | ☑️ |
+| `remote.execute.cmd()` | ☑️ |
+| `remote.execute.R()` | ☑️ |
 | `setup_modellauncher()` | |
 | `start_qsub()` | |
 | `start_rabbitmq()` | |
 | `start_serial()` | |
 | `start.model.runs()` | |
 | `runModule.start.model.runs()` | |
-| `test_remote()` | ✅ |
+| `test_remote()` | ☑️ |
 
 ### `PEcAn.settings`
 
@@ -36,7 +50,7 @@
 | `check.inputs()` | |
 | `check.database()` | |
 | `check.bety.version()` | |
-| `check.settings()` | ✅ |
+| `check.settings()` | ☑️ |
 | `check.run.settings()` | |
 | `check.model.settings()` | |
 | `check.workflow.settings()` | |
@@ -48,20 +62,20 @@
 | `getRunSettings()` | |
 | `setOutDir()` | |
 | `setDates()` | |
-| `fix.deprecated.settings()` | ✅ |
+| `fix.deprecated.settings()` | ☑️ |
 | `get_args()` | |
 | `listToXml.default()` | |
 | `loadPath.sitePFT()` | |
-| `MultiSettings()` | ✅ |
-| `papply()` | ✅ |
+| `MultiSettings()` | ☑️ |
+| `papply()` | ☑️ |
 | `site.pft.linkage()` | |
 | `prepare.settings()` | |
-| `read.settings()` | ✅ |
+| `read.settings()` | ☑️ |
 | `strip_comments()` | |
-| `SafeList()` | ✅ |
-| `Settings()` | ✅ |
+| `SafeList()` | ☑️ |
+| `Settings()` | ☑️ |
 | `site.pft.link.settings()` | |
-| `update.settings()` | ✅ |
+| `update.settings()` | ☑️ |
 | `write.settings()` | |
 
 ### `PEcAn.utils`
@@ -74,8 +88,8 @@
 | `cf2doy()` | |
 | `clear.scratch()` | |
 | `days_in_year()` | |
-| `distn.stats()` | ✅ |
-| `distn.table.stats()` | ✅ |
+| `distn.stats()` | ☑️ |
+| `distn.table.stats()` | ☑️ |
 | `download.url()` | |
 | `url_found()` | |
 | `full.path()` | |
@@ -91,42 +105,42 @@
 | `r2bugs.distributions()` | |
 | `bugs2r.distributions()` | |
 | `bugs.rdist()` | |
-| `read_web_config()` | ✅ |
-| `read.output()` | ✅ |
+| `read_web_config()` | ☑️ |
+| `read.output()` | ☑️ |
 | `remove.config()` | |
 | `seconds_in_year()` | |
-| `status.start()` | ✅ |
-| `status.end()` | ✅ |
-| `status.skip()` | ✅ |
-| `status.check()` | ✅ |
+| `status.start()` | ☑️ |
+| `status.end()` | ☑️ |
+| `status.skip()` | ☑️ |
+| `status.check()` | ☑️ |
 | `get_status_path()` | |
 | `timezone_hour()` | |
 | `to_ncdim()` | |
 | `to_ncvar()` | |
-| `transformstats()` | ✅ |
-| `ud_convert()` | ✅ |
-| `unit_is_parseable()` | ✅ |
+| `transformstats()` | ☑️ |
+| `ud_convert()` | ☑️ |
+| `unit_is_parseable()` | ☑️ |
 | `units_are_equivalent()` | |
-| `mstmipvar()` | ✅ |
+| `mstmipvar()` | ☑️ |
 | `left.pad.zeros()` | |
 | `zero.truncate()` | |
 | `rsync()` | |
 | `ssh()` | |
-| `vecpaste()` | ✅ |
-| `get.run.id()` | ✅ |
+| `vecpaste()` | ☑️ |
+| `get.run.id()` | ☑️ |
 | `zero.bounded.density()` | |
-| `summarize.result()` | ✅ |
+| `summarize.result()` | ☑️ |
 | `get.stats.mcmc()` | |
 | `paste.stats()` | |
 | `get.parameter.stat()` | |
 | `pdf.stats()` | |
 | `trait.lookup()` | |
 | `tabnum()` | |
-| `arrhenius.scaling()` | ✅ |
+| `arrhenius.scaling()` | ☑️ |
 | `capitalize()` | |
 | `newxtable()` | |
 | `bibtexify()` | |
-| `as.sequence()` | ✅ |
+| `as.sequence()` | ☑️ |
 | `temp.settings()` | |
 | `tryl()` | |
 | `load.modelpkg()` | |
@@ -151,10 +165,10 @@
 | `convert_input()` | |
 | `.get.file.deletion.commands()` | |
 | `append.covariate()` | |
-| `query.covariates()` | ✅ |
-| `arrhenius.scaling.traits()` | ✅ |
+| `query.covariates()` | ☑️ |
+| `arrhenius.scaling.traits()` | ☑️ |
 | `filter_sunleaf_traits()` | |
-| `db_merge_into()` | ✅ |
+| `db_merge_into()` | ☑️ |
 | `dbfile.input.insert()` | |
 | `dbfile.input.check()` | |
 | `dbfile.posterior.insert()` | |
@@ -164,20 +178,20 @@
 | `dbfile.file()` | |
 | `dbfile.id()` | |
 | `dbfile.move()` | |
-| `derive.trait()` | ✅ |
+| `derive.trait()` | ☑️ |
 | `derive.traits()` | |
 | `fetch.stats2se()` | |
 | `get_postgres_envvars()` | |
-| `get.trait.data.pft()` | ✅ |
+| `get.trait.data.pft()` | ☑️ |
 | `get.trait.data()` | |
 | `input.name.check()` | |
-| `insert_table()` | ✅ |
+| `insert_table()` | ☑️ |
 | `match_dbcols()` | |
 | `match_colnames()` | |
 | `insert.format.vars()` | |
 | `met_inputs()` | |
 | `pft.add.spp()` | |
-| `query_pfts()` | ✅ |
+| `query_pfts()` | ☑️ |
 | `query.data()` | |
 | `betyConnect()` | |
 | `fancy_scientific()` | |
@@ -196,58 +210,56 @@
 | `query.file.path()` | |
 | `query.format.vars()` | |
 | `bety2pecan()` | |
-| `query.pft_species()` | ✅ |
-| `query.pft_cultivars()` | ✅ |
+| `query.pft_species()` | ☑️ |
+| `query.pft_cultivars()` | ☑️ |
 | `query.priors()` | |
 | `query_priors()` | |
 | `query.site()` | |
 | `query.trait.data()` | |
-| `query.traits()` | ✅ |
+| `query.traits()` | ☑️ |
 | `query.yields()` | |
 | `search_references()` | |
 | `search_reference_single()` | |
 | `stamp_started()` | |
 | `stamp_finished()` | |
-| `symmetric_setdiff()` | ✅ |
-| `take.samples()` | ✅ |
+| `symmetric_setdiff()` | ☑️ |
+| `take.samples()` | ☑️ |
 | `try2sqlite()` | |
-| `db.query()` | ✅ |
+| `db.query()` | ☑️ |
 | `db.open()` | |
-| `db.close()` | ✅ |
+| `db.close()` | ☑️ |
 | `db.print.connections()` | |
 | `db.exists()` | |
 | `db.showQueries()` | |
 | `db.getShowQueries()` | |
-| `get.id()` | ✅ | 
+| `get.id()` | ☑️ | 
 | `default_hostname()` | |
 
 ### `PEcAn.logger`
 
-**PR :** [Improving test coverage for PEcAn.logger package #3171](https://github.com/PecanProject/pecan/pull/3171)
-
 | Function Name | Status of Unit Testing |
 |---|---|
-| `logger.debug()` | ✅ |
-| `logger.info()` | ✅ |
-| `logger.warn()` | ✅ |
-| `logger.error()` | ✅ |
+| `logger.debug()` | ☑️ |
+| `logger.info()` | ☑️ |
+| `logger.warn()` | ☑️ |
+| `logger.error()` | ☑️ |
 | `logger.severe()` | |
 | `logger.message()` | |
-| `logger.setLevel()` | |
+| `logger.setLevel()` | ☑️ |
 | `logger.getLevelNumber()` | |
-| `logger.getLevel()` | ✅ |
+| `logger.getLevel()` | ☑️ |
 | `logger.setUseConsole()` | |
 | `logger.setOutputFile()` | |
 |`logger.setQuitOnSevere()`| |
 |`logger.setWidth()`| |
-|`print2string()`| |
+|`print2string()`| ✅ |
 |`severeifnot()`| |
-|`errorifnot()`| |
-|`warnifnot()`| |
-|`infoifnot()`| |
-|`debugifnot()`| |
-|`check_conditions()`| |
-|`is_definitely_true()`| |
+|`errorifnot()`| ✅ |
+|`warnifnot()`| ✅ |
+|`infoifnot()`| ✅ |
+|`debugifnot()`| ✅ |
+|`check_conditions()`| ✅ |
+|`is_definitely_true()`| ✅ |
 
 ### `PEcAn.visualization`
 
@@ -272,7 +284,7 @@
 | `find_formats_without_inputs()` | |
 | `find_inputs_without_formats()` | |
 | `get_table_column_names()` | |
-| `new.taylor()` | ✅ |
+| `new.taylor()` | ☑️ |
 | `write_out_table()` | |
 
 
