@@ -243,17 +243,17 @@
 | `logger.info()` | ☑️ |
 | `logger.warn()` | ☑️ |
 | `logger.error()` | ☑️ |
-| `logger.severe()` | |
+| `logger.severe()` | ✅ |
 | `logger.message()` | |
 | `logger.setLevel()` | ☑️ |
 | `logger.getLevelNumber()` | |
 | `logger.getLevel()` | ☑️ |
-| `logger.setUseConsole()` | |
+| `logger.setUseConsole()` | ☑️ |
 | `logger.setOutputFile()` | |
-|`logger.setQuitOnSevere()`| |
+|`logger.setQuitOnSevere()`| ✅ |
 |`logger.setWidth()`| |
 |`print2string()`| ✅ |
-|`severeifnot()`| |
+|`severeifnot()`| ✅ |
 |`errorifnot()`| ✅ |
 |`warnifnot()`| ✅ |
 |`infoifnot()`| ✅ |
