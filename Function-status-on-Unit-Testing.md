@@ -246,7 +246,7 @@
 | `logger.severe()` | ✅ |
 | `logger.message()` | |
 | `logger.setLevel()` | ☑️ |
-| `logger.getLevelNumber()` | |
+| `logger.getLevelNumber()` | ✅ |
 | `logger.getLevel()` | ☑️ |
 | `logger.setUseConsole()` | ☑️ |
 | `logger.setOutputFile()` | |
