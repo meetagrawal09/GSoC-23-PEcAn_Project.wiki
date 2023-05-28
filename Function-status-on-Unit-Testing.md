@@ -244,14 +244,14 @@
 | `logger.warn()` | ☑️ |
 | `logger.error()` | ☑️ |
 | `logger.severe()` | ✅ |
-| `logger.message()` | |
+| `logger.message()` | ✅ |
 | `logger.setLevel()` | ☑️ |
 | `logger.getLevelNumber()` | ✅ |
 | `logger.getLevel()` | ☑️ |
 | `logger.setUseConsole()` | ☑️ |
 | `logger.setOutputFile()` | |
 |`logger.setQuitOnSevere()`| ✅ |
-|`logger.setWidth()`| |
+|`logger.setWidth()`| ✅ |
 |`print2string()`| ✅ |
 |`severeifnot()`| ✅ |
 |`errorifnot()`| ✅ |
