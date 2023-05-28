@@ -249,7 +249,7 @@
 | `logger.getLevelNumber()` | ✅ |
 | `logger.getLevel()` | ☑️ |
 | `logger.setUseConsole()` | ☑️ |
-| `logger.setOutputFile()` | |
+| `logger.setOutputFile()` | ✅ |
 |`logger.setQuitOnSevere()`| ✅ |
 |`logger.setWidth()`| ✅ |
 |`print2string()`| ✅ |
