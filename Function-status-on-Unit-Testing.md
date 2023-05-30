@@ -5,6 +5,7 @@
   | Title | Link |
   |---|---|
   | Improving test coverage for `PEcAn.logger` package | [#3171](https://github.com/PecanProject/pecan/pull/3171) |
+  | Improving test coverage for `PEcAn.settings` package | [#3175](https://github.com/PecanProject/pecan/pull/3175) |
   
   **Legend** 
 
@@ -49,14 +50,14 @@
 | `addSecrets()` | |
 | `check.inputs()` | |
 | `check.database()` | |
-| `check.bety.version()` | |
+| `check.bety.version()` | ✅ |
 | `check.settings()` | ☑️ |
 | `check.run.settings()` | |
 | `check.model.settings()` | |
 | `check.workflow.settings()` | |
 | `check.database.settings()` | |
 | `check.ensemble.settings()` | |
-| `clean.settings()` | |
+| `clean.settings()` | ✅ |
 | `createSitegroupMultiSettings()` | |
 | `createMultiSiteSettings()` | |
 | `getRunSettings()` | |
