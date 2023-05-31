@@ -47,7 +47,7 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `addSecrets()` | |
+| `addSecrets()` | ✅ |
 | `check.inputs()` | |
 | `check.database()` | |
 | `check.bety.version()` | ✅ |
@@ -66,7 +66,7 @@
 | `fix.deprecated.settings()` | ☑️ |
 | `get_args()` | |
 | `listToXml.default()` | |
-| `loadPath.sitePFT()` | |
+| `loadPath.sitePFT()` | ✅ |
 | `MultiSettings()` | ☑️ |
 | `papply()` | ☑️ |
 | `site.pft.linkage()` | |
@@ -77,7 +77,7 @@
 | `Settings()` | ☑️ |
 | `site.pft.link.settings()` | |
 | `update.settings()` | ☑️ |
-| `write.settings()` | |
+| `write.settings()` | ✅ |
 
 ### `PEcAn.utils`
 
