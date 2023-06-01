@@ -60,16 +60,16 @@
 | `clean.settings()` | ✅ |
 | `createSitegroupMultiSettings()` | |
 | `createMultiSiteSettings()` | |
-| `getRunSettings()` | |
-| `setOutDir()` | |
-| `setDates()` | |
+| `getRunSettings()` | ✅ |
+| `setOutDir()` | ✅ |
+| `setDates()` | ✅ |
 | `fix.deprecated.settings()` | ☑️ |
-| `get_args()` | |
+| `get_args()` | ✅ |
 | `listToXml.default()` | |
 | `loadPath.sitePFT()` | ✅ |
 | `MultiSettings()` | ☑️ |
 | `papply()` | ☑️ |
-| `site.pft.linkage()` | |
+| `site.pft.linkage()` | ✅ |
 | `prepare.settings()` | |
 | `read.settings()` | ☑️ |
 | `strip_comments()` | |
