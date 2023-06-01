@@ -13,7 +13,8 @@
   |---|---|
   | ☑️ | Test Existed before GSoC |
   | ✅ | Test added during GSoC |
-
+  | ⛔ | Test not required |
+  | 💻 | Function to be tested using Integration Test |
 
 ### `PEcAn.remote`
 
@@ -70,7 +71,7 @@
 | `MultiSettings()` | ☑️ |
 | `papply()` | ☑️ |
 | `site.pft.linkage()` | ✅ |
-| `prepare.settings()` | |
+| `prepare.settings()` | ⛔ |
 | `read.settings()` | ☑️ |
 | `strip_comments()` | ✅ |
 | `SafeList()` | ☑️ |
@@ -227,7 +228,7 @@
 | `take.samples()` | ☑️ |
 | `try2sqlite()` | |
 | `db.query()` | ☑️ |
-| `db.open()` | |
+| `db.open()` | 💻 |
 | `db.close()` | ☑️ |
 | `db.print.connections()` | |
 | `db.exists()` | |
