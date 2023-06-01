@@ -58,8 +58,8 @@
 | `check.database.settings()` | |
 | `check.ensemble.settings()` | |
 | `clean.settings()` | ✅ |
-| `createSitegroupMultiSettings()` | |
-| `createMultiSiteSettings()` | |
+| `createSitegroupMultiSettings()` | ✅ |
+| `createMultiSiteSettings()` | ✅ |
 | `getRunSettings()` | ✅ |
 | `setOutDir()` | ✅ |
 | `setDates()` | ✅ |
@@ -72,7 +72,7 @@
 | `site.pft.linkage()` | ✅ |
 | `prepare.settings()` | |
 | `read.settings()` | ☑️ |
-| `strip_comments()` | |
+| `strip_comments()` | ✅ |
 | `SafeList()` | ☑️ |
 | `Settings()` | ☑️ |
 | `site.pft.link.settings()` | |
