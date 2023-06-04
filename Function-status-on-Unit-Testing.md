@@ -49,15 +49,15 @@
 | Function Name | Status of Unit Testing |
 |---|---|
 | `addSecrets()` | ✅ |
-| `check.inputs()` | |
-| `check.database()` | |
+| `check.inputs()` | ✅ |
+| `check.database()` | ✅ |
 | `check.bety.version()` | ✅ |
 | `check.settings()` | ☑️ |
-| `check.run.settings()` | |
-| `check.model.settings()` | |
-| `check.workflow.settings()` | |
-| `check.database.settings()` | |
-| `check.ensemble.settings()` | |
+| `check.run.settings()` | ✅ |
+| `check.model.settings()` | ✅ |
+| `check.workflow.settings()` | ✅ |
+| `check.database.settings()` | ✅ |
+| `check.ensemble.settings()` | ✅ |
 | `clean.settings()` | ✅ |
 | `createSitegroupMultiSettings()` | ✅ |
 | `createMultiSiteSettings()` | ✅ |
