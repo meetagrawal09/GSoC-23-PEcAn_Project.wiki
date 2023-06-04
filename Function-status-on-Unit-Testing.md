@@ -66,7 +66,7 @@
 | `setDates()` | ✅ |
 | `fix.deprecated.settings()` | ☑️ |
 | `get_args()` | ✅ |
-| `listToXml.default()` | |
+| `listToXml.default()` | ✅ |
 | `loadPath.sitePFT()` | ✅ |
 | `MultiSettings()` | ☑️ |
 | `papply()` | ☑️ |
@@ -76,7 +76,7 @@
 | `strip_comments()` | ✅ |
 | `SafeList()` | ☑️ |
 | `Settings()` | ☑️ |
-| `site.pft.link.settings()` | |
+| `site.pft.link.settings()` | ✅ |
 | `update.settings()` | ☑️ |
 | `write.settings()` | ✅ |
 
