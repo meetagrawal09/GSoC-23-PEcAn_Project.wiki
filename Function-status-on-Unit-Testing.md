@@ -6,6 +6,7 @@
   |---|---|
   | Improving test coverage for `PEcAn.logger` package | [#3171](https://github.com/PecanProject/pecan/pull/3171) |
   | Improving test coverage for `PEcAn.settings` package | [#3175](https://github.com/PecanProject/pecan/pull/3175) |
+  | Improving test coverage for `PEcAn.DB` package | [#3180](https://github.com/PecanProject/pecan/pull/3180) |
   
   **Legend** 
 
@@ -166,10 +167,10 @@
 | `clone_pft()` | |
 | `convert_input()` | |
 | `.get.file.deletion.commands()` | |
-| `append.covariate()` | |
+| `append.covariate()` | ✅ |
 | `query.covariates()` | ☑️ |
 | `arrhenius.scaling.traits()` | ☑️ |
-| `filter_sunleaf_traits()` | |
+| `filter_sunleaf_traits()` | ✅ |
 | `db_merge_into()` | ☑️ |
 | `dbfile.input.insert()` | |
 | `dbfile.input.check()` | |
