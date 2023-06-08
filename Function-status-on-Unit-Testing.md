@@ -184,11 +184,11 @@
 | `dbfile.move()` | |
 | `derive.trait()` | ☑️ |
 | `derive.traits()` | |
-| `fetch.stats2se()` | |
+| `fetch.stats2se()` | ⛔ |
 | `get_postgres_envvars()` | |
 | `get.trait.data.pft()` | ☑️ |
 | `get.trait.data()` | |
-| `input.name.check()` | |
+| `input.name.check()` | 💻 |
 | `insert_table()` | ☑️ |
 | `match_dbcols()` | |
 | `match_colnames()` | |
@@ -221,11 +221,11 @@
 | `query.site()` | |
 | `query.trait.data()` | |
 | `query.traits()` | ☑️ |
-| `query.yields()` | |
+| `query.yields()` | 💻 |
 | `search_references()` | |
 | `search_reference_single()` | |
-| `stamp_started()` | |
-| `stamp_finished()` | |
+| `stamp_started()` | 💻 |
+| `stamp_finished()` | 💻 |
 | `symmetric_setdiff()` | ☑️ |
 | `take.samples()` | ☑️ |
 | `try2sqlite()` | |
