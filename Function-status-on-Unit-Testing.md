@@ -162,8 +162,9 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `assign.treatments()` | |
-| `check.lists()` | |
+| `assign.treatments()` | ✅ |
+| `drop.columns()` | ✅ |
+| `check.lists()` | ✅ |
 | `clone_pft()` | |
 | `convert_input()` | |
 | `.get.file.deletion.commands()` | |
