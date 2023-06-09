@@ -72,13 +72,20 @@ Lets breakdown the `download.ERA5.old` function as a PoC(Proof of Concept) to ch
   * **Input Parameter Values**
     ```
     outfolder  <- "./era5Data"
-    start_date <- "2010-01-01",
-    end_date   <- "2010-02-01",
+    start_date <- "2010-01-01"
+    end_date   <- "2010-02-01"
     lat.in     <- 45.5594
     lon.in     <- -84.6738
     ```
 
   * **Steps**
+    * Download and install (system should have `python` and it's default paths configured): 
+      1. `reticulate` : R package
+      2. `cdsapi` : Python package
+
+    * Complete the setup for accessing data from the CDS API by following : [How to use the CDS API](https://cds.climate.copernicus.eu/api-how-to#install-the-cds-api-key)
+
+    * 
 
   * **Results**
 
