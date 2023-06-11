@@ -216,16 +216,16 @@
 | `bety2pecan()` | |
 | `query.pft_species()` | ☑️ |
 | `query.pft_cultivars()` | ☑️ |
-| `query.priors()` | |
-| `query_priors()` | |
+| `query.priors()` | ✅ |
+| `query_priors()` | ✅ |
 | `query.site()` | |
 | `query.trait.data()` | |
 | `query.traits()` | ☑️ |
 | `query.yields()` | 💻 |
 | `search_references()` | |
 | `search_reference_single()` | |
-| `stamp_started()` | 💻 |
-| `stamp_finished()` | 💻 |
+| `stamp_started()` | ✅ |
+| `stamp_finished()` | ✅ |
 | `symmetric_setdiff()` | ☑️ |
 | `take.samples()` | ☑️ |
 | `try2sqlite()` | |
