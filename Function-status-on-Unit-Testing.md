@@ -221,13 +221,13 @@
 | `query.site()` | ✅ |
 | `query.trait.data()` | |
 | `query.traits()` | ☑️ |
-| `query.yields()` | 💻 |
+| `query.yields()` | ✅ |
 | `search_references()` | |
 | `search_reference_single()` | |
 | `stamp_started()` | ✅ |
 | `stamp_finished()` | ✅ |
 | `symmetric_setdiff()` | ☑️ |
-| `take.samples()` | ☑️ |
+| `take.samples()` | ✅ |
 | `try2sqlite()` | |
 | `db.query()` | ☑️ |
 | `db.open()` | 💻 |
