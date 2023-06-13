@@ -196,7 +196,7 @@
 | `met_inputs()` | |
 | `pft.add.spp()` | |
 | `query_pfts()` | ☑️ |
-| `query.data()` | |
+| `query.data()` | ✅ |
 | `betyConnect()` | |
 | `fancy_scientific()` | |
 | `dplyr.count()` | |
@@ -217,8 +217,8 @@
 | `query.pft_species()` | ☑️ |
 | `query.pft_cultivars()` | ☑️ |
 | `query.priors()` | ✅ |
-| `query_priors()` | ✅ |
-| `query.site()` | |
+| `query_priors()` | |
+| `query.site()` | ✅ |
 | `query.trait.data()` | |
 | `query.traits()` | ☑️ |
 | `query.yields()` | 💻 |
