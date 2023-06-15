@@ -198,12 +198,12 @@
 | `query_pfts()` | ☑️ |
 | `query.data()` | ✅ |
 | `betyConnect()` | |
-| `fancy_scientific()` | |
-| `dplyr.count()` | |
+| `fancy_scientific()` | ✅ |
+| `dplyr.count()` | ✅ |
 | `ncdays2date()` | |
-| `dbHostInfo()` | |
-| `workflows()` | |
-| `workflow()` | |
+| `dbHostInfo()` | ✅ |
+| `workflows()` | ✅ |
+| `workflow()` | ✅ |
 | `runs()` | |
 | `get_workflow_ids()` | |
 | `get_users()` | |
