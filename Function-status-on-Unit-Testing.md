@@ -204,9 +204,9 @@
 | `dbHostInfo()` | ✅ |
 | `workflows()` | ✅ |
 | `workflow()` | ✅ |
-| `runs()` | |
-| `get_workflow_ids()` | |
-| `get_users()` | |
+| `runs()` | ✅ |
+| `get_workflow_ids()` | ✅ |
+| `get_users()` | ✅ |
 | `get_run_ids()` | |
 | `get_var_names()` | |
 | `var_names_all()` | |
