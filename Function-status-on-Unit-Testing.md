@@ -7,6 +7,7 @@
   | Improving test coverage for `PEcAn.logger` package | [#3171](https://github.com/PecanProject/pecan/pull/3171) |
   | Improving test coverage for `PEcAn.settings` package | [#3175](https://github.com/PecanProject/pecan/pull/3175) |
   | Improving test coverage for `PEcAn.DB` package | [#3180](https://github.com/PecanProject/pecan/pull/3180) |
+  | Improving test coverage for `PEcAn.utils` package | [#3188](https://github.com/PecanProject/pecan/pull/3188) |
   
   **Legend** 
 
@@ -125,8 +126,8 @@
 | `unit_is_parseable()` | ☑️ |
 | `units_are_equivalent()` | |
 | `mstmipvar()` | ☑️ |
-| `left.pad.zeros()` | |
-| `zero.truncate()` | |
+| `left.pad.zeros()` | ✅ |
+| `zero.truncate()` | ✅ |
 | `rsync()` | |
 | `ssh()` | |
 | `vecpaste()` | ☑️ |
@@ -137,7 +138,7 @@
 | `paste.stats()` | |
 | `get.parameter.stat()` | |
 | `pdf.stats()` | |
-| `trait.lookup()` | |
+| `trait.lookup()` | ⛔ |
 | `tabnum()` | |
 | `arrhenius.scaling()` | ☑️ |
 | `capitalize()` | |
