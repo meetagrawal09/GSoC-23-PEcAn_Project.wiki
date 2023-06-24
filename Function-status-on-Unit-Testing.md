@@ -207,7 +207,7 @@
 | `runs()` | ✅ |
 | `get_workflow_ids()` | ✅ |
 | `get_users()` | ✅ |
-| `get_run_ids()` | |
+| `get_run_ids()` | ✅ |
 | `get_var_names()` | |
 | `var_names_all()` | |
 | `load_data_single_run()` | |
@@ -236,7 +236,7 @@
 | `db.exists()` | |
 | `db.showQueries()` | |
 | `db.getShowQueries()` | |
-| `get.id()` | ☑️ | 
+| `get.id()` | ☑️ |
 | `default_hostname()` | |
 
 ### `PEcAn.logger`
