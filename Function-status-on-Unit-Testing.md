@@ -139,11 +139,11 @@
 | `get.parameter.stat()` | |
 | `pdf.stats()` | |
 | `trait.lookup()` | ⛔ |
-| `tabnum()` | |
+| `tabnum()` | ✅ |
 | `arrhenius.scaling()` | ☑️ |
-| `capitalize()` | |
+| `capitalize()` | ✅ |
 | `newxtable()` | |
-| `bibtexify()` | |
+| `bibtexify()` | ✅ |
 | `as.sequence()` | ☑️ |
 | `temp.settings()` | |
 | `tryl()` | |
