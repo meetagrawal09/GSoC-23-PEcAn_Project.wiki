@@ -212,7 +212,7 @@
 | `get_var_names()` | |
 | `var_names_all()` | |
 | `load_data_single_run()` | |
-| `query.file.path()` | |
+| `query.file.path()` | ✅ |
 | `query.format.vars()` | |
 | `bety2pecan()` | |
 | `query.pft_species()` | ☑️ |
