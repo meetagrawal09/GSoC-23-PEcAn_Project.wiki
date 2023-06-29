@@ -233,12 +233,12 @@
 | `db.query()` | ☑️ |
 | `db.open()` | 💻 |
 | `db.close()` | ☑️ |
-| `db.print.connections()` | |
+| `db.print.connections()` | ✅ |
 | `db.exists()` | |
-| `db.showQueries()` | |
-| `db.getShowQueries()` | |
+| `db.showQueries()` | ✅ |
+| `db.getShowQueries()` | ✅ |
 | `get.id()` | ☑️ |
-| `default_hostname()` | |
+| `default_hostname()` | ✅ |
 
 ### `PEcAn.logger`
 
