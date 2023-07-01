@@ -8,6 +8,9 @@
   | Improving test coverage for `PEcAn.settings` package | [#3175](https://github.com/PecanProject/pecan/pull/3175) |
   | Improving test coverage for `PEcAn.DB` package | [#3180](https://github.com/PecanProject/pecan/pull/3180) |
   | Improving test coverage for `PEcAn.utils` package | [#3188](https://github.com/PecanProject/pecan/pull/3188) |
+  | Improving test coverage for `PEcAn.remote` package | [#3190](https://github.com/PecanProject/pecan/pull/3190) |
+  | Improving test coverage for `PEcAn.qaqc` package | [#3191](https://github.com/PecanProject/pecan/pull/3191) |
+  | Improving test coverage for `PEcAn.visualization` package | [#]() |
   
   **Legend** 
 
@@ -29,7 +32,7 @@
 | `kill.tunnel()` | |
 | `open_tunnel()` | |
 | `qsub_get_jobid()` | ☑️ |
-| `rabbitmq_parse_uri()` | |
+| `rabbitmq_parse_uri()` | ✅ |
 | `rabbitmq_send_message()` | |
 | `rabbitmq_create_queue()` | |
 | `rabbitmq_post_message()` | |
@@ -192,7 +195,7 @@
 | `input.name.check()` | 💻 |
 | `insert_table()` | ☑️ |
 | `match_dbcols()` | |
-| `match_colnames()` | |
+| `match_colnames()` | ✅ |
 | `insert.format.vars()` | |
 | `met_inputs()` | |
 | `pft.add.spp()` | |
@@ -210,7 +213,7 @@
 | `get_users()` | ✅ |
 | `get_run_ids()` | ✅ |
 | `get_var_names()` | |
-| `var_names_all()` | |
+| `var_names_all()` | ✅ |
 | `load_data_single_run()` | |
 | `query.file.path()` | ✅ |
 | `query.format.vars()` | |
