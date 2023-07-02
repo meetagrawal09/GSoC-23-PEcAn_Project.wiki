@@ -30,7 +30,7 @@
 | `fqdn()` | ☑️ |
 | `is.localhost()` | ☑️ |
 | `kill.tunnel()` | ✅ |
-| `open_tunnel()` |  |
+| `open_tunnel()` | |
 | `qsub_get_jobid()` | ☑️ |
 | `rabbitmq_parse_uri()` | ✅ |
 | `rabbitmq_send_message()` | ✅ |
@@ -42,9 +42,9 @@
 | `remote.execute.cmd()` | ☑️ |
 | `remote.execute.R()` | ☑️ |
 | `setup_modellauncher()` | |
-| `start_qsub()` | |
-| `start_rabbitmq()` | |
-| `start_serial()` | |
+| `start_qsub()` | ✅ |
+| `start_rabbitmq()` | ✅ |
+| `start_serial()` | ✅ |
 | `start.model.runs()` | ⛔ |
 | `runModule.start.model.runs()` | ⛔ |
 | `test_remote()` | ☑️ |
