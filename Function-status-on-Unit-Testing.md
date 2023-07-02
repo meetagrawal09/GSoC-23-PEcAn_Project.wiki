@@ -33,10 +33,10 @@
 | `open_tunnel()` | |
 | `qsub_get_jobid()` | ☑️ |
 | `rabbitmq_parse_uri()` | ✅ |
-| `rabbitmq_send_message()` | |
-| `rabbitmq_create_queue()` | |
-| `rabbitmq_post_message()` | |
-| `rabbitmq_get_message()` | |
+| `rabbitmq_send_message()` | ✅ |
+| `rabbitmq_create_queue()` | ✅ |
+| `rabbitmq_post_message()` |  |
+| `rabbitmq_get_message()` |  |
 | `remote.copy.from()` | |
 | `remote.copy.to()` | ☑️ |
 | `remote.execute.cmd()` | ☑️ |
