@@ -25,18 +25,18 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `check_model_run()` | |
+| `check_model_run()` | ✅ |
 | `qsub_run_finished()` | ☑️ |
 | `fqdn()` | ☑️ |
 | `is.localhost()` | ☑️ |
-| `kill.tunnel()` | |
+| `kill.tunnel()` | ✅ |
 | `open_tunnel()` | |
 | `qsub_get_jobid()` | ☑️ |
 | `rabbitmq_parse_uri()` | ✅ |
 | `rabbitmq_send_message()` | ✅ |
 | `rabbitmq_create_queue()` | ✅ |
-| `rabbitmq_post_message()` |  |
-| `rabbitmq_get_message()` |  |
+| `rabbitmq_post_message()` | ✅ |
+| `rabbitmq_get_message()` | ✅ |
 | `remote.copy.from()` | |
 | `remote.copy.to()` | ☑️ |
 | `remote.execute.cmd()` | ☑️ |
@@ -45,8 +45,8 @@
 | `start_qsub()` | |
 | `start_rabbitmq()` | |
 | `start_serial()` | |
-| `start.model.runs()` | |
-| `runModule.start.model.runs()` | |
+| `start.model.runs()` | ⛔ |
+| `runModule.start.model.runs()` | ⛔ |
 | `test_remote()` | ☑️ |
 
 ### `PEcAn.settings`
