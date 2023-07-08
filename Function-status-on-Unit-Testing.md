@@ -19,7 +19,7 @@
   | ☑️ | Test Existed before GSoC |
   | ✅ | Test added during GSoC |
   | ⛔ | Test not required |
-  | ❌ | Skipped since no call instance of the function |
+  | ⭕ | Skipped since no call instance of the function |
   | 💻 | Function to be tested using Integration Test |
 
 ### `PEcAn.remote`
@@ -91,9 +91,9 @@
 | Function Name | Status of Unit Testing |
 |---|---|
 | `cf2datetime()` | ✅ |
-| `datetime2cf()` | |
-| `datetime2doy()` | |
-| `cf2doy()` | |
+| `datetime2cf()` | ✅ |
+| `datetime2doy()` | ✅ |
+| `cf2doy()` | ✅ |
 | `clear.scratch()` | |
 | `days_in_year()` | |
 | `distn.stats()` | ☑️ |
@@ -276,14 +276,14 @@
 |---|---|
 | `add_icon()` | ✅ |
 | `ciEnvelope()` | |
-| `map.output()` | ❌ |
+| `map.output()` | ⭕ |
 | `data.fetch()` | |
 | `plot_netcdf()` | |
-| `dhist()` | ❌ |
-| `iqr()` | ❌ |
+| `dhist()` | ⭕ |
+| `iqr()` | ⭕ |
 | `plot_data()` | |
-| `theme_border()` | ❌ |
-| `vwReg()` | ❌ |
+| `theme_border()` | ⭕ |
+| `vwReg()` | ⭕ |
 
 ### `PEcAn.qaqc`
 
