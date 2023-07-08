@@ -105,7 +105,7 @@
 | `listToArgString()` | ✅ |
 | `.parseArg()` | ✅ |
 | `load_local()` | ✅ |
-| `sendmail()` | |
+| `sendmail()` | ✅ |
 | `match_file()` | |
 | `mcmc.list2init()` | |
 | `n_leap_day()` | |
@@ -292,7 +292,7 @@
 | `cull_database_entries()` | |
 | `find_formats_without_inputs()` | |
 | `find_inputs_without_formats()` | |
-| `get_table_column_names()` | |
+| `get_table_column_names()` | ✅ |
 | `new.taylor()` | ☑️ |
 | `write_out_table()` | |
 
