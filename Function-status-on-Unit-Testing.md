@@ -10,7 +10,7 @@
   | Improving test coverage for `PEcAn.utils` package | [#3188](https://github.com/PecanProject/pecan/pull/3188) |
   | Improving test coverage for `PEcAn.remote` package | [#3190](https://github.com/PecanProject/pecan/pull/3190) |
   | Improving test coverage for `PEcAn.qaqc` package | [#3191](https://github.com/PecanProject/pecan/pull/3191) |
-  | Improving test coverage for `PEcAn.visualization` package | [#]() |
+  | Improving test coverage for `PEcAn.visualization` package | [#3192](https://github.com/PecanProject/pecan/pull/3192) |
   
   **Legend** 
 
@@ -19,6 +19,7 @@
   | ☑️ | Test Existed before GSoC |
   | ✅ | Test added during GSoC |
   | ⛔ | Test not required |
+  | ❌ | Skipped since no call instance of the function |
   | 💻 | Function to be tested using Integration Test |
 
 ### `PEcAn.remote`
@@ -89,7 +90,7 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `cf2datetime()` | |
+| `cf2datetime()` | ✅ |
 | `datetime2cf()` | |
 | `datetime2doy()` | |
 | `cf2doy()` | |
@@ -127,7 +128,7 @@
 | `transformstats()` | ☑️ |
 | `ud_convert()` | ☑️ |
 | `unit_is_parseable()` | ☑️ |
-| `units_are_equivalent()` | |
+| `units_are_equivalent()` | ✅ |
 | `mstmipvar()` | ☑️ |
 | `left.pad.zeros()` | ✅ |
 | `zero.truncate()` | ✅ |
@@ -273,16 +274,16 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `add_icon()` | |
+| `add_icon()` | ✅ |
 | `ciEnvelope()` | |
-| `map.output()` | |
+| `map.output()` | ❌ |
 | `data.fetch()` | |
 | `plot_netcdf()` | |
-| `dhist()` | |
-| `iqr()` | |
+| `dhist()` | ❌ |
+| `iqr()` | ❌ |
 | `plot_data()` | |
-| `theme_border()` | |
-| `vwReg()` | |
+| `theme_border()` | ❌ |
+| `vwReg()` | ❌ |
 
 ### `PEcAn.qaqc`
 
