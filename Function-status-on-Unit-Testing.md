@@ -101,10 +101,10 @@
 | `download.url()` | ✅ |
 | `url_found()` | ⛔ |
 | `full.path()` | ⛔ |
-| `get.ensemble.inputs()` | |
-| `listToArgString()` | |
-| `.parseArg()` | |
-| `load_local()` | |
+| `get.ensemble.inputs()` | ✅ |
+| `listToArgString()` | ✅ |
+| `.parseArg()` | ✅ |
+| `load_local()` | ✅ |
 | `sendmail()` | |
 | `match_file()` | |
 | `mcmc.list2init()` | |
