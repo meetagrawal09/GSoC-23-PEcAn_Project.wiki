@@ -94,13 +94,13 @@
 | `datetime2cf()` | ✅ |
 | `datetime2doy()` | ✅ |
 | `cf2doy()` | ✅ |
-| `clear.scratch()` | |
-| `days_in_year()` | |
+| `clear.scratch()` | ✅ |
+| `days_in_year()` | ✅ |
 | `distn.stats()` | ☑️ |
 | `distn.table.stats()` | ☑️ |
-| `download.url()` | |
-| `url_found()` | |
-| `full.path()` | |
+| `download.url()` | ✅ |
+| `url_found()` | ⛔ |
+| `full.path()` | ⛔ |
 | `get.ensemble.inputs()` | |
 | `listToArgString()` | |
 | `.parseArg()` | |
