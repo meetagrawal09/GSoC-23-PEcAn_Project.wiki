@@ -116,13 +116,13 @@
 | `read_web_config()` | ☑️ |
 | `read.output()` | ☑️ |
 | `remove.config()` | |
-| `seconds_in_year()` | |
+| `seconds_in_year()` | ✅ |
 | `status.start()` | ☑️ |
 | `status.end()` | ☑️ |
 | `status.skip()` | ☑️ |
 | `status.check()` | ☑️ |
 | `get_status_path()` | |
-| `timezone_hour()` | |
+| `timezone_hour()` | ✅ |
 | `to_ncdim()` | |
 | `to_ncvar()` | |
 | `transformstats()` | ☑️ |
