@@ -108,8 +108,8 @@
 | `sendmail()` | ✅ |
 | `match_file()` | |
 | `mcmc.list2init()` | |
-| `n_leap_day()` | |
-| `need_packages()` | |
+| `n_leap_day()` | ✅ |
+| `need_packages()` | ✅ |
 | `r2bugs.distributions()` | |
 | `bugs2r.distributions()` | |
 | `bugs.rdist()` | |
