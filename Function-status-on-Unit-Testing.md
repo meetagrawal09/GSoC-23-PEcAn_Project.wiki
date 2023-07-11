@@ -149,12 +149,12 @@
 | `newxtable()` | |
 | `bibtexify()` | ✅ |
 | `as.sequence()` | ☑️ |
-| `temp.settings()` | |
+| `temp.settings()` | ✅ |
 | `tryl()` | |
 | `load.modelpkg()` | |
-| `misc.convert()` | |
-| `misc.are.convertible()` | |
-| `convert.expr()` | |
+| `misc.convert()` | ✅ |
+| `misc.are.convertible()` | ✅ |
+| `convert.expr()` | ✅ |
 | `download_file()` | |
 | `retry.func()` | |
 | `robustly()` | |
