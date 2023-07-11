@@ -132,8 +132,8 @@
 | `mstmipvar()` | ☑️ |
 | `left.pad.zeros()` | ✅ |
 | `zero.truncate()` | ✅ |
-| `rsync()` | |
-| `ssh()` | |
+| `rsync()` | ✅ |
+| `ssh()` | ✅ |
 | `vecpaste()` | ☑️ |
 | `get.run.id()` | ☑️ |
 | `zero.bounded.density()` | |
