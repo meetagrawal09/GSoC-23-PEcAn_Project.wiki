@@ -289,11 +289,11 @@
 
 | Function Name | Status of Unit Testing |
 |---|---|
-| `cull_database_entries()` | |
-| `find_formats_without_inputs()` | |
-| `find_inputs_without_formats()` | |
+| `cull_database_entries()` | ✅ |
+| `find_formats_without_inputs()` | ✅ |
+| `find_inputs_without_formats()` | ✅ |
 | `get_table_column_names()` | ✅ |
 | `new.taylor()` | ☑️ |
-| `write_out_table()` | |
+| `write_out_table()` | ✅ |
 
 
