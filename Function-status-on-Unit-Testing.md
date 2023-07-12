@@ -160,8 +160,8 @@
 | `robustly()` | |
 | `get.quantiles()` | |
 | `get.sa.sample.list()` | |
-| `get.sa.samples()` | |
-| `met2model.exists()` | |
+| `get.sa.samples()` | ✅ |
+| `met2model.exists()` | ✅ |
 
 ### `PEcAn.DB`
 
