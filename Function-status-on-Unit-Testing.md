@@ -110,8 +110,8 @@
 | `mcmc.list2init()` | |
 | `n_leap_day()` | ✅ |
 | `need_packages()` | ✅ |
-| `r2bugs.distributions()` | |
-| `bugs2r.distributions()` | |
+| `r2bugs.distributions()` | ✅ |
+| `bugs2r.distributions()` | ✅ |
 | `bugs.rdist()` | |
 | `read_web_config()` | ☑️ |
 | `read.output()` | ☑️ |
@@ -139,7 +139,7 @@
 | `zero.bounded.density()` | |
 | `summarize.result()` | ☑️ |
 | `get.stats.mcmc()` | |
-| `paste.stats()` | |
+| `paste.stats()` | ✅ |
 | `get.parameter.stat()` | |
 | `pdf.stats()` | |
 | `trait.lookup()` | ⛔ |
