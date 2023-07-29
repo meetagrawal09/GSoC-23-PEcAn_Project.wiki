@@ -277,8 +277,8 @@
 | `add_icon()` | ✅ |
 | `ciEnvelope()` | |
 | `map.output()` | ⭕ |
-| `data.fetch()` | |
-| `plot_netcdf()` | |
+| `data.fetch()` | ✅ |
+| `plot_netcdf()` | ✅ |
 | `dhist()` | ⭕ |
 | `iqr()` | ⭕ |
 | `plot_data()` | |
