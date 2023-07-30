@@ -23,7 +23,4 @@
             1) Spatial Data Access
             2) Tabular Data Access
 
-
-3) Adding methods and approaches to better unit and intergation testing to the PEcAn Documentation.
-
 Link to Project : [GSoC Project Page](https://summerofcode.withgoogle.com/programs/2023/projects/ozz95eVk)
