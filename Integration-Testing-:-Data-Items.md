@@ -5,6 +5,8 @@
 | Title | Link |
 |---|---|
 | Added Integration Tests for `download.CRUNCEP` | [#3203](https://github.com/PecanProject/pecan/pull/3203) |
+| Added Integration Tests for `download.ERA5` | [#3207](https://github.com/PecanProject/pecan/pull/3207) |
+| Added Integration Tests for `download.AmerifluxLBL` | [#3208](https://github.com/PecanProject/pecan/pull/3208) |
 
 ### **`CRUNCEP`**
 
