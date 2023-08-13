@@ -136,21 +136,21 @@
 | `ssh()` | ✅ |
 | `vecpaste()` | ☑️ |
 | `get.run.id()` | ☑️ |
-| `zero.bounded.density()` | |
+| `zero.bounded.density()` | ✅ |
 | `summarize.result()` | ☑️ |
 | `get.stats.mcmc()` | |
 | `paste.stats()` | ✅ |
 | `get.parameter.stat()` | |
-| `pdf.stats()` | |
+| `pdf.stats()` | ✅ |
 | `trait.lookup()` | ⛔ |
 | `tabnum()` | ✅ |
 | `arrhenius.scaling()` | ☑️ |
 | `capitalize()` | ✅ |
-| `newxtable()` | |
+| `newxtable()` | ✅ |
 | `bibtexify()` | ✅ |
 | `as.sequence()` | ☑️ |
 | `temp.settings()` | ✅ |
-| `tryl()` | |
+| `tryl()` | ✅ |
 | `load.modelpkg()` | |
 | `misc.convert()` | ✅ |
 | `misc.are.convertible()` | ✅ |
