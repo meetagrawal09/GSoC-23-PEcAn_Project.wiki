@@ -121,7 +121,7 @@
 | `status.end()` | ☑️ |
 | `status.skip()` | ☑️ |
 | `status.check()` | ☑️ |
-| `get_status_path()` | |
+| `get_status_path()` | ✅ |
 | `timezone_hour()` | ✅ |
 | `to_ncdim()` | |
 | `to_ncvar()` | |
