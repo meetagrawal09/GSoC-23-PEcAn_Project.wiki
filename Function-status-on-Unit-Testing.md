@@ -155,9 +155,9 @@
 | `misc.convert()` | ✅ |
 | `misc.are.convertible()` | ✅ |
 | `convert.expr()` | ✅ |
-| `download_file()` | |
-| `retry.func()` | |
-| `robustly()` | |
+| `download_file()` | ✅ |
+| `retry.func()` | ✅ |
+| `robustly()` | ⛔ |
 | `get.quantiles()` | |
 | `get.sa.sample.list()` | |
 | `get.sa.samples()` | ✅ |
