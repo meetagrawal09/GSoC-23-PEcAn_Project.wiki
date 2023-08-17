@@ -171,8 +171,8 @@
 | `drop.columns()` | ✅ |
 | `check.lists()` | ✅ |
 | `clone_pft()` | |
-| `convert_input()` | |
-| `.get.file.deletion.commands()` | |
+| `convert_input()` | ✅ |
+| `.get.file.deletion.commands()` | ✅ |
 | `append.covariate()` | ✅ |
 | `query.covariates()` | ☑️ |
 | `arrhenius.scaling.traits()` | ☑️ |
