@@ -178,8 +178,8 @@
 | `arrhenius.scaling.traits()` | ☑️ |
 | `filter_sunleaf_traits()` | ✅ |
 | `db_merge_into()` | ☑️ |
-| `dbfile.input.insert()` | |
-| `dbfile.input.check()` | |
+| `dbfile.input.insert()` | ✅ |
+| `dbfile.input.check()` | ✅ |
 | `dbfile.posterior.insert()` | ✅ |
 | `dbfile.posterior.check()` | ✅ |
 | `dbfile.insert()` | ✅ |
