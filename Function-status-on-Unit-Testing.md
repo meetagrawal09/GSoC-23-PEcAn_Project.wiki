@@ -180,12 +180,12 @@
 | `db_merge_into()` | ☑️ |
 | `dbfile.input.insert()` | |
 | `dbfile.input.check()` | |
-| `dbfile.posterior.insert()` | |
-| `dbfile.posterior.check()` | |
-| `dbfile.insert()` | |
-| `dbfile.check()` | |
-| `dbfile.file()` | |
-| `dbfile.id()` | |
+| `dbfile.posterior.insert()` | ✅ |
+| `dbfile.posterior.check()` | ✅ |
+| `dbfile.insert()` | ✅ |
+| `dbfile.check()` | ✅ |
+| `dbfile.file()` | ✅ |
+| `dbfile.id()` | ✅ |
 | `dbfile.move()` | |
 | `derive.trait()` | ☑️ |
 | `derive.traits()` | |
