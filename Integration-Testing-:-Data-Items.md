@@ -41,39 +41,6 @@ Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to che
 
 ***
 
-### **`Fluxnet2015`**
-
-Lets breakdown the `download.Fluxnet2015` function as a PoC(Proof of Concept) to checking file formats.
-
-  * **Input Parameter Values**
-    ```
-    sitename   <- 'Niwot Ridge Forest/LTER NWT1'
-    lat        <-  40.0329
-    lon        <- -105.546
-    start_date <- "2000/01/01"
-    end_date   <- "2014/12/31"
-    outfolder  <- "./fluxnetData"
-    ```
-  * **Steps**
-  * **Results**
-
-***
-### **`NOAA GEFS`**
-
-Lets breakdown the `download.NOAA_GEFS` function as a PoC(Proof of Concept) to checking file formats.
-
-  * **Input Parameter Values**
-    ```
-    outfolder <- "./noaa_gefsData" 
-    lat.in    <- 45.805925 
-    lon.in    <- -90.07961 
-    site_id   <- 676
-    ```
-  * **Steps**
-  * **Results**
-
-***
-
 ### **`ERA5`**
 
 Lets breakdown the `download.ERA5.old` function as a PoC(Proof of Concept) to checking file formats.
@@ -147,16 +114,3 @@ Lets breakdown the `download.AmerifluxLBL` function as a PoC(Proof of Concept) t
     1 2011-01-01 00:00 2022-04-26 23:30 AMF_US-Akn_BASE_HH_6-5
 
     ```
-***
-
-## `PEcAn.data.land`
-### `NEON`
-
-Lets breakdown the `download_NEON_soilmoist` function as a PoC(Proof of Concept) to checking file formats.
-
-  * **Input Parameter Values**
-    ```
-    
-    ```
-  * **Steps**
-  * **Results**
