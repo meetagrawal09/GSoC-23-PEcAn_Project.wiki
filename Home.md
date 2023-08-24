@@ -12,16 +12,8 @@
 2) Adding Integration tests for the following data items:
      + `pecan.data.atmosphere` package
          - `CRUNCEP`
-         - `Fluxnet2015`
          - `Ameriflux LBL`
          - `ERA5` 
-         - `NOAA GEFS`
-        
-     + `pecan.data.land` package
-         - Accessing the `NEON (National Ecological Observatory Network)` data portal API.
-         - Soil Data Access
-            1) Spatial Data Access
-            2) Tabular Data Access
 
 Link to Project : [GSoC Project Page](https://summerofcode.withgoogle.com/programs/2023/projects/ozz95eVk)
 
