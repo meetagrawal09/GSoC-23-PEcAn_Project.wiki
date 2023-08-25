@@ -2,15 +2,15 @@
    
   **Pull Requests**
 
-  | Title | Link |
-  |---|---|
-  | Improving test coverage for `PEcAn.logger` package | [#3171](https://github.com/PecanProject/pecan/pull/3171) |
-  | Improving test coverage for `PEcAn.settings` package | [#3175](https://github.com/PecanProject/pecan/pull/3175) |
-  | Improving test coverage for `PEcAn.DB` package | [#3180](https://github.com/PecanProject/pecan/pull/3180) |
-  | Improving test coverage for `PEcAn.utils` package | [#3188](https://github.com/PecanProject/pecan/pull/3188) |
-  | Improving test coverage for `PEcAn.remote` package | [#3190](https://github.com/PecanProject/pecan/pull/3190) |
-  | Improving test coverage for `PEcAn.qaqc` package | [#3191](https://github.com/PecanProject/pecan/pull/3191) |
-  | Improving test coverage for `PEcAn.visualization` package | [#3192](https://github.com/PecanProject/pecan/pull/3192) |
+  | Title | Link | Status |
+  |---|---|---|
+  | Improving test coverage for `PEcAn.logger` package | [#3171](https://github.com/PecanProject/pecan/pull/3171) | Merged |
+  | Improving test coverage for `PEcAn.settings` package | [#3175](https://github.com/PecanProject/pecan/pull/3175) | Merged |
+  | Improving test coverage for `PEcAn.DB` package | [#3180](https://github.com/PecanProject/pecan/pull/3180) | Merged |
+  | Improving test coverage for `PEcAn.utils` package | [#3188](https://github.com/PecanProject/pecan/pull/3188) | Merged |
+  | Improving test coverage for `PEcAn.remote` package | [#3190](https://github.com/PecanProject/pecan/pull/3190) | Merged |
+  | Improving test coverage for `PEcAn.qaqc` package | [#3191](https://github.com/PecanProject/pecan/pull/3191) | Merged |
+  | Improving test coverage for `PEcAn.visualization` package | [#3192](https://github.com/PecanProject/pecan/pull/3192) | Merged |
   
   **Legend** 
 
