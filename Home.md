@@ -32,7 +32,6 @@ Link to Project : [GSoC Project Page](https://summerofcode.withgoogle.com/progra
   | Improving test coverage for `PEcAn.remote` package | [#3190](https://github.com/PecanProject/pecan/pull/3190) |
   | Improving test coverage for `PEcAn.qaqc` package | [#3191](https://github.com/PecanProject/pecan/pull/3191) |
   | Improving test coverage for `PEcAn.visualization` package | [#3192](https://github.com/PecanProject/pecan/pull/3192) | 
- 
 
 ### Phase 2 
 
@@ -43,5 +42,3 @@ Link to Project : [GSoC Project Page](https://summerofcode.withgoogle.com/progra
   | Added Integration Tests for `download.CRUNCEP` | [#3203](https://github.com/PecanProject/pecan/pull/3203) |
   | Added Integration Tests for `download.ERA5` | [#3207](https://github.com/PecanProject/pecan/pull/3207) |
   | Added Integration Tests for `download.AmerifluxLBL` | [#3208](https://github.com/PecanProject/pecan/pull/3208) |
-
-## Acknowledgment
