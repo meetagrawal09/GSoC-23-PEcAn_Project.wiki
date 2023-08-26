@@ -275,13 +275,13 @@
 | Function Name | Status of Unit Testing |
 |---|---|
 | `add_icon()` | ✅ |
-| `ciEnvelope()` | |
+| `ciEnvelope()` | ⭕ |
 | `map.output()` | ⭕ |
 | `data.fetch()` | ✅ |
 | `plot_netcdf()` | ✅ |
 | `dhist()` | ⭕ |
 | `iqr()` | ⭕ |
-| `plot_data()` | |
+| `plot_data()` | ✅ |
 | `theme_border()` | ⭕ |
 | `vwReg()` | ⭕ |
 
