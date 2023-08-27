@@ -22,6 +22,25 @@
   | ⭕ | Skipped since no call instance of the function |
   | 💻 | Function to be tested using Integration Test |
 
+  **Test Coverage**
+
+  | Package Name | Total Functions | Test Coverage before GSoC | Test Coverage after GSoC |
+  |---|---|---|---|
+  | `PEcAn.remote` | 23 | 35% | 91% |
+  | `PEcAn.settings` | 31 | 26% | 100% |
+  | `PEcAn.utils` | 72 | 24% | 85% |
+  | `PEcAn.DB` | 76 | 18% | 75% |
+  | `PEcAn.logger` | 21 | 33% | 100% |
+  | `PEcAn.visualization` | 10 | 0% | 100% |
+  | `PEcAn.qaqc` | 6 | 17% | 100% |
+ 
+  * Formula Used 
+  
+      ```
+      Test Coverage = total functions having unit tests associated with them / total number of functions in the package 
+      ```
+
+
 ### `PEcAn.remote`
 
 | Function Name | Status of Unit Testing |
