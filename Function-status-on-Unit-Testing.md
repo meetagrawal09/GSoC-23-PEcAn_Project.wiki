@@ -198,7 +198,7 @@
 | `match_dbcols()` | |
 | `match_colnames()` | ✅ |
 | `insert.format.vars()` | |
-| `met_inputs()` | |
+| `met_inputs()` | ✅ |
 | `pft.add.spp()` | |
 | `query_pfts()` | ☑️ |
 | `query.data()` | ✅ |
@@ -238,7 +238,7 @@
 | `db.open()` | 💻 |
 | `db.close()` | ☑️ |
 | `db.print.connections()` | ✅ |
-| `db.exists()` | |
+| `db.exists()` | 💻 |
 | `db.showQueries()` | ✅ |
 | `db.getShowQueries()` | ✅ |
 | `get.id()` | ☑️ |
