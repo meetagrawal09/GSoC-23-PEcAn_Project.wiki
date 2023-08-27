@@ -37,8 +37,6 @@ Lets breakdown the `download.CRUNCEP` function as a PoC(Proof of Concept) to che
       
     The `download.CRUNCEP` function possesses a parameter `maxErrors` which can be the max number of times we can make a retry inorder to get the relevant data. This should be given emphasis when making a hit over this API to check if it is up and running.
 
-  * **Results**
-
 ***
 
 ### **`ERA5`**
@@ -63,11 +61,9 @@ Lets breakdown the `download.ERA5.old` function as a PoC(Proof of Concept) to ch
 
     * 
 
-  * **Results**
-
 ***
 
-### **`Ameriflux LBL`**
+### **`AmerifluxLBL`**
 
 Lets breakdown the `download.AmerifluxLBL` function as a PoC(Proof of Concept) to checking file formats.
 
@@ -106,11 +102,3 @@ Lets breakdown the `download.AmerifluxLBL` function as a PoC(Proof of Concept) t
       ```
        > Add a test to check if available files have Half-hourly or Hourly data file.
 
-  * **Results**
-    ```
-                                            file       host mimetype        formatname
-    1 ./amerifluxData/AMF_US-Akn_BASE_HH_6-5.csv pecan_host text/csv AMERIFLUX_BASE_HH
-             startdate          enddate            dbfile.name
-    1 2011-01-01 00:00 2022-04-26 23:30 AMF_US-Akn_BASE_HH_6-5
-
-    ```
